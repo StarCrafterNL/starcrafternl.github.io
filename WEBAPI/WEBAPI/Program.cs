@@ -4,6 +4,7 @@ using WEBAPI.Data;
 using WEBAPI.Features.Projects;
 using WEBAPI.Features.Blogposts;
 using WEBAPI.Features.Auth;
+using WEBAPI.Features.Contact;
 
 var builder = WebApplication.CreateBuilder(args);
 
@@ -56,7 +57,10 @@ app.UseAuthorization();
 
 app.MapRegistreerEndpoint();
 app.MapLoginEndpoint();
+app.MapMeEndpoint();
+app.MapLogoutEndpoint();
 app.MapProjectEndpoints();
+app.MapContactEndpoints();
 app.MapBlogpostEndpoints();
 
 using (var scope = app.Services.CreateScope())

@@ -13,4 +13,5 @@ public class PortfolioDBContext : IdentityDbContext<IdentityUser>
 
     public DbSet<Projects> Projects => Set<Projects>();
     public DbSet<BlogPost> BlogPosts => Set<BlogPost>();
+    public DbSet<ContactBericht> ContactBerichten => Set<ContactBericht>();
 }

@@ -1,0 +1,70 @@
+.overmij-pagina p {
+  font-size: 20px;
+  max-width: 70%;
+}
+
+.HHS, .Hogeschool-Leiden, .AH, .Autstede {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+  margin-bottom: 30px;
+}
+
+.HHS p, .Hogeschool-Leiden p, .AH p, .Autstede p {
+  font-size: 18px;
+  line-height: 1.6;
+  margin: 0;
+}
+
+.studie, .vrijwilligerswerk {
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+  margin-bottom: 20px;
+}
+
+@media only screen and (max-width: 480px) {
+  .overmij-pagina p {
+    font-size: 16px;
+    max-width: 100%;
+  }
+
+  .HHS, .Hogeschool-Leiden, .AH, .Autstede {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+  }
+
+  .HHS img, .Hogeschool-Leiden img, .AH img, .Autstede img,
+  .studie img, .vrijwilligerswerk img {
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    margin: 0 auto 10px;
+  }
+
+  .HHS p, .Hogeschool-Leiden p, .AH p, .Autstede p {
+    font-size: 16px;
+  }
+}
+
+@media only screen and (min-width: 481px) and (max-width: 1024px) {
+  .overmij-pagina p {
+    font-size: 18px;
+    max-width: 85%;
+  }
+
+  .HHS, .Hogeschool-Leiden, .AH, .Autstede {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 18px;
+  }
+
+  .HHS img, .Hogeschool-Leiden img, .AH img, .Autstede img {
+    width: 180px;
+    max-width: 40%;
+    height: auto;
+    margin: 0 auto;
+  }
+}

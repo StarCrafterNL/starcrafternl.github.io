@@ -21,6 +21,7 @@ public static class ProjectEndpoints
                     Beschrijving = p.Beschrijving,
                     Categorie = p.Categorie,
                     GitHubUrl = p.GitHubUrl,
+                    AfbeeldingUrl = p.AfbeeldingUrl,
                     Datum = p.Datum
                 })
                 .ToListAsync();
@@ -45,6 +46,7 @@ public static class ProjectEndpoints
                 Beschrijving = project.Beschrijving,
                 Categorie = project.Categorie,
                 GitHubUrl = project.GitHubUrl,
+                AfbeeldingUrl = project.AfbeeldingUrl,
                 Datum = project.Datum
             };
 
@@ -60,6 +62,7 @@ public static class ProjectEndpoints
                 Beschrijving = dto.Beschrijving,
                 Categorie = dto.Categorie,
                 GitHubUrl = dto.GitHubUrl,
+                AfbeeldingUrl = dto.AfbeeldingUrl,
                 Datum = dto.Datum
             }).Entity;
 
@@ -72,6 +75,7 @@ public static class ProjectEndpoints
                 Beschrijving = project.Beschrijving,
                 Categorie = project.Categorie,
                 GitHubUrl = project.GitHubUrl,
+                AfbeeldingUrl = project.AfbeeldingUrl,
                 Datum = project.Datum
             };
 
@@ -93,6 +97,7 @@ public static class ProjectEndpoints
             project.Beschrijving = dto.Beschrijving;
             project.Categorie = dto.Categorie;
             project.GitHubUrl = dto.GitHubUrl;
+            project.AfbeeldingUrl = dto.AfbeeldingUrl;
             project.Datum = dto.Datum;
 
             await db.SaveChangesAsync();

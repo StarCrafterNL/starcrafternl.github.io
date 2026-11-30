@@ -1,0 +1,123 @@
+.contact-pagina h1 {
+  text-align: center;
+}
+
+#contactformulier, .styled-form {
+  border-radius: 5px;
+  background-color: #f2f2f2;
+  padding: 20px;
+  max-width: 700px;
+  margin: 20px auto;
+}
+
+#contactformulier label, .styled-form label {
+  display: block;
+  font-weight: 600;
+  margin-top: 8px;
+}
+
+#contactformulier input[type=text],
+#contactformulier input[type=email],
+#contactformulier textarea,
+.styled-form input,
+.styled-form textarea,
+.styled-form select {
+  width: 100%;
+  padding: 12px;
+  margin: 8px 0;
+  display: inline-block;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  box-sizing: border-box;
+}
+
+#contactformulier input[type=submit],
+.styled-form button[type=submit] {
+  width: 100%;
+  background-color: #585a58;
+  color: white;
+  padding: 14px;
+  margin: 8px 0;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+#contactformulier input[type=submit]:hover,
+.styled-form button[type=submit]:hover {
+  background-color: #19801e;
+}
+
+.melding {
+  padding: 10px 14px;
+  border-radius: 4px;
+  margin-bottom: 15px;
+  font-size: 14px;
+}
+
+.melding.fout {
+  color: #c0392b;
+  background-color: #fde8e8;
+  border: 1px solid #e74c3c;
+}
+
+.melding.succes {
+  color: #155724;
+  background-color: #eafaf1;
+  border: 1px solid #2ecc71;
+}
+
+.input-ongeldig {
+  border: 2px solid #ff1900 !important;
+  background-color: #fdf2f2;
+}
+
+.veld-fout {
+  display: block;
+  color: #ff1900;
+  font-size: 0.85rem;
+  font-weight: 600;
+  margin-top: 4px;
+  margin-bottom: 8px;
+}
+
+/* Actieknoppen voor detailpagina's (Bewerken, Verwijderen, Annuleren) */
+.detail-acties {
+  display: flex;
+  gap: 10px;
+  margin-top: 20px;
+  flex-wrap: wrap;
+}
+
+.btn-actie {
+  padding: 10px 18px;
+  background-color: rgb(65, 62, 62);
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.btn-actie:hover {
+  background-color: #222222;
+}
+
+.btn-verwijder {
+  padding: 10px 18px;
+  background-color: #c0392b;
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.btn-verwijder:hover {
+  background-color: #962d22;
+}

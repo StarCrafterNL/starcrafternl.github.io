@@ -28,3 +28,42 @@ export async function getProjectById(id, signal) {
 
   return response.json();
 }
+
+
+export async function createProject(projectData) {
+  const response = await fetch('/api/projects', {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    credentials: 'include',
+    body: JSON.stringify(projectData),
+  });
+  if (response.status === 401 || response.status === 403) {
+    throw new Error('Je hebt geen rechten om projecten toe te voegen.');
+  }
+  if (!response.ok) throw new Error(`Aanmaken mislukt (status: ${response.status})`);
+  return response.json();
+}
+
+export async function updateProject(id, projectData) {
+  const response = await fetch(`/api/projects/${id}`, {
+    method: 'PUT',
+    headers: { 'Content-Type': 'application/json' },
+    credentials: 'include',
+    body: JSON.stringify(projectData),
+  });
+  if (response.status === 401 || response.status === 403) {
+    throw new Error('Je hebt geen rechten om dit project te bewerken.');
+  }
+  if (!response.ok) throw new Error(`Bijwerken mislukt (status: ${response.status})`);
+}
+
+export async function deleteProject(id) {
+  const response = await fetch(`/api/projects/${id}`, {
+    method: 'DELETE',
+    credentials: 'include',
+  });
+  if (response.status === 401 || response.status === 403) {
+    throw new Error('Je hebt geen rechten om dit project te verwijderen.');
+  }
+  if (!response.ok) throw new Error(`Verwijderen mislukt (status: ${response.status})`);
+}

@@ -244,6 +244,34 @@ namespace WEBAPI.Migrations
                     b.ToTable("BlogPosts");
                 });
 
+            modelBuilder.Entity("WEBAPI.Data.Entities.ContactBericht", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("int");
+
+                    SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("Id"));
+
+                    b.Property<string>("AfzenderEmail")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<string>("Bericht")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<string>("UserId")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<DateTime>("VerzondenOp")
+                        .HasColumnType("datetime2");
+
+                    b.HasKey("Id");
+
+                    b.ToTable("ContactBerichten");
+                });
+
             modelBuilder.Entity("WEBAPI.Data.Entities.Projects", b =>
                 {
                     b.Property<int>("Id")
@@ -251,6 +279,9 @@ namespace WEBAPI.Migrations
                         .HasColumnType("int");
 
                     SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("Id"));
+
+                    b.Property<string>("AfbeeldingUrl")
+                        .HasColumnType("nvarchar(max)");
 
                     b.Property<string>("Beschrijving")
                         .IsRequired()
