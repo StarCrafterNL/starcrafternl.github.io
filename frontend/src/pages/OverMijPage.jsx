@@ -49,9 +49,9 @@ export default function OverMijPage() {
           Ik ben hier inmiddels zeven jaar werkzaam en heb veel verschillende verantwoordelijkheden gehad,
           zoals geldafhandeling, klantenservice en het aansturen van collega&apos;s. Daarnaast heb ik aanvullende
           projecten opgepakt; dit houdt in: het aansturen van de overstap naar een nieuwe bloemenleverancier
-          en het opzetten van een volledig nieuwe bloemenafdeling. Ook beheer ik de emballageacties
-          binnen mijn filiaal. Hiervoor ben ik het eerste contactpersoon voor geïnteresseerde stichtingen
-          en draag ik zorg voor hun validatie en de afhandeling van de acties.
+          en het opzetten van een volledig nieuwe bloemenafdeling. Ook beheerde ik de emballageacties
+          binnen mijn filiaal. Hiervoor was ik het eerste contactpersoon voor geïnteresseerde stichtingen
+          en draagde ik de zorg voor hun validatie en de afhandeling van de acties.
         </p>
         <img src="/images/overmij/ah.png" alt="logo Albert Heijn" />
       </div>
