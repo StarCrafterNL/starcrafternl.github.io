@@ -99,8 +99,8 @@ jobs:
           containerAppName: wpfw-api
           imageToDeploy: ${{ env.REGISTRY }}/${{ env.API_IMAGE_NAME }}:${{ github.sha }}
           registryUrl: ${{ env.REGISTRY }}
-          registryUsername: ${{ secrets.ACR_USERNAME }}
-          registryPassword: ${{ secrets.ACR_PASSWORD }}
+
+
 
       - name: Deploy Frontend to Azure Container Apps
         uses: azure/container-apps-deploy-action@v2
@@ -109,5 +109,5 @@ jobs:
           containerAppName: wpfw-frontend
           imageToDeploy: ${{ env.REGISTRY }}/${{ env.FRONTEND_IMAGE_NAME }}:${{ github.sha }}
           registryUrl: ${{ env.REGISTRY }}
-          registryUsername: ${{ secrets.ACR_USERNAME }}
-          registryPassword: ${{ secrets.ACR_PASSWORD }}
+
+
