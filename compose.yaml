@@ -1,0 +1,49 @@
+services:
+  db:
+    image: mcr.microsoft.com/mssql/server:2022-latest
+    container_name: wpfw-sqlserver
+    environment:
+      ACCEPT_EULA: "Y"
+      MSSQL_SA_PASSWORD: "${MSSQL_SA_PASSWORD}"
+    ports:
+      - "1433:1433"
+    volumes:
+      - mssql_data:/var/opt/mssql
+    networks:
+      - wpfw-net
+
+  api:
+    build:
+      context: ./WEBAPI/WEBAPI
+      dockerfile: Dockerfile
+    container_name: wpfw-api
+    restart: on-failure
+    environment:
+      ASPNETCORE_ENVIRONMENT: "Development"
+      ConnectionStrings__DefaultConnection: "Server=db;Database=PortfolioDb;User Id=sa;Password=${MSSQL_SA_PASSWORD};TrustServerCertificate=True;"
+    ports:
+      - "8080:8080"
+    depends_on:
+      - db
+    networks:
+      - wpfw-net
+
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+      args:
+        VITE_API_URL: "http://localhost:8080"
+    container_name: wpfw-frontend
+    ports:
+      - "3000:80"
+    depends_on:
+      - api
+    networks:
+      - wpfw-net
+
+volumes:
+  mssql_data:
+
+networks:
+  wpfw-net:

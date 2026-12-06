@@ -1,0 +1,18 @@
+# Geheimen & omgevingsvariabelen
+.env
+.env.*
+!.env.example
+
+# .NET / Visual Studio
+bin/
+obj/
+.vs/
+*.user
+*.suo
+TestResults/
+appsettings.Development.json
+secrets.json
+
+# Besturingssysteem
+.DS_Store
+Thumbs.db
