@@ -69,6 +69,9 @@ app.MapBlogpostEndpoints();
 
 using (var scope = app.Services.CreateScope())
 {
+    var dbContext = scope.ServiceProvider.GetRequiredService<PortfolioDBContext>();
+    await dbContext.Database.MigrateAsync();
+
     var roleManager = scope.ServiceProvider.GetRequiredService<RoleManager<IdentityRole>>();
     string[] rollen = ["Gast", "Editor", "Admin"];
 
