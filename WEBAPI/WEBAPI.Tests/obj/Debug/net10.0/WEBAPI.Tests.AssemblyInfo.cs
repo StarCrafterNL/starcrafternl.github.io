@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("WEBAPI.Tests")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+9298f1f0752d796ebefbf3e24524850691958600")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+aec9ad7b35044f23c450dccd28bd0fae7d57fef8")]
 [assembly: System.Reflection.AssemblyProductAttribute("WEBAPI.Tests")]
 [assembly: System.Reflection.AssemblyTitleAttribute("WEBAPI.Tests")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

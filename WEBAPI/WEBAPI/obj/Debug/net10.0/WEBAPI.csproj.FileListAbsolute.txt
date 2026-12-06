@@ -207,3 +207,16 @@ C:\Users\vigo_\OneDrive\Documenten\repositories\starcrafternl.github.io\WEBAPI\W
 C:\Users\vigo_\OneDrive\Documenten\repositories\starcrafternl.github.io\WEBAPI\WEBAPI\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
 C:\Users\vigo_\OneDrive\Documenten\repositories\starcrafternl.github.io\WEBAPI\WEBAPI\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
 C:\Users\vigo_\OneDrive\Documenten\repositories\starcrafternl.github.io\WEBAPI\WEBAPI\bin\Debug\net10.0\Microsoft.AspNetCore.Identity.EntityFrameworkCore.dll
+c:\Users\vigo_\OneDrive\Documenten\repositories\starcrafternl.github.io\WEBAPI\WEBAPI\bin\Debug\net10.0\WEBAPI.staticwebassets.runtime.json
+c:\Users\vigo_\OneDrive\Documenten\repositories\starcrafternl.github.io\WEBAPI\WEBAPI\bin\Debug\net10.0\WEBAPI.runtimeconfig.dev.json
+c:\Users\vigo_\OneDrive\Documenten\repositories\starcrafternl.github.io\WEBAPI\WEBAPI\obj\Debug\net10.0\HotReload\Microsoft.NET.Sdk.BlazorWeb.HotReload.lib.module.js
+c:\Users\vigo_\OneDrive\Documenten\repositories\starcrafternl.github.io\WEBAPI\WEBAPI\obj\Debug\net10.0\HotReload\Microsoft.NET.Sdk.BlazorWeb.HotReload.BrowserTools.js
+c:\Users\vigo_\OneDrive\Documenten\repositories\starcrafternl.github.io\WEBAPI\WEBAPI\obj\Debug\net10.0\HotReload\Microsoft.NET.Sdk.BlazorWeb.HotReload.BrowserTools.Config.js
+c:\Users\vigo_\OneDrive\Documenten\repositories\starcrafternl.github.io\WEBAPI\WEBAPI\obj\Debug\net10.0\HotReload\browser-tools-key.public.json
+c:\Users\vigo_\OneDrive\Documenten\repositories\starcrafternl.github.io\WEBAPI\WEBAPI\obj\Debug\net10.0\HotReload\browser-tools-key.private.json
+c:\Users\vigo_\OneDrive\Documenten\repositories\starcrafternl.github.io\WEBAPI\WEBAPI\obj\Debug\net10.0\jsmodules\jsmodules.build.manifest.json
+c:\Users\vigo_\OneDrive\Documenten\repositories\starcrafternl.github.io\WEBAPI\WEBAPI\obj\Debug\net10.0\scopedcss\scopedcss.cache
+c:\Users\vigo_\OneDrive\Documenten\repositories\starcrafternl.github.io\WEBAPI\WEBAPI\obj\Debug\net10.0\compressed\hnodeizuy6-{0}-tchfgznwy8-tchfgznwy8.gz
+c:\Users\vigo_\OneDrive\Documenten\repositories\starcrafternl.github.io\WEBAPI\WEBAPI\obj\Debug\net10.0\compressed\ie12rpvrsb-{0}-6v4isav7p0-6v4isav7p0.gz
+c:\Users\vigo_\OneDrive\Documenten\repositories\starcrafternl.github.io\WEBAPI\WEBAPI\obj\Debug\net10.0\compressed\alv4ihc09x-{0}-v1vy2to33n-v1vy2to33n.gz
+c:\Users\vigo_\OneDrive\Documenten\repositories\starcrafternl.github.io\WEBAPI\WEBAPI\obj\Debug\net10.0\compressed\qil8k2ifbf-{0}-ysew0n4kjn-ysew0n4kjn.gz

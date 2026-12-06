@@ -8,6 +8,8 @@ using WEBAPI.Features.Contact;
 
 var builder = WebApplication.CreateBuilder(args);
 
+//SERVICE CONFIGURATIE (Dependency Injection)
+
 builder.Services.AddDbContext<PortfolioDBContext>(options =>
     options.UseSqlServer(builder.Configuration.GetConnectionString("DefaultConnection")));
 
@@ -41,6 +43,8 @@ builder.Services.AddEndpointsApiExplorer();
 builder.Services.AddSwaggerGen();
 
 var app = builder.Build();
+
+//DE REQUEST PIPELINE (Middleware)
 
 if (app.Environment.IsDevelopment())
 {
